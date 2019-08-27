@@ -1,7 +1,4 @@
-# ElasticSearch
-
 ## Description
-
 
 ## Usage
 

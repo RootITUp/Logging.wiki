@@ -1,5 +1,3 @@
-# WinEventLog
-
 ## Description
 
 ## Usage

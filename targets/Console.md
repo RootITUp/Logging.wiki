@@ -1,5 +1,3 @@
-# Console
-
 ## Description
 
 ## Usage

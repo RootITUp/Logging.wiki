@@ -1,5 +1,3 @@
-# Slack
-
 ## Description
 
 ## Usage

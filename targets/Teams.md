@@ -1,5 +1,3 @@
-# Teams
-
 ## Description
 
 ## Usage

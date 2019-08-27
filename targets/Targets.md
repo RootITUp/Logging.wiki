@@ -1,5 +1,3 @@
-# Targets
-
 The *Targets* property stores the used logging targets, it's where you define where to route your messages.
 
 Keys of the hashtable depends on the target you are configuring. The module ships with 8 targets but you can write your own for specific usage.

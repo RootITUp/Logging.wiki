@@ -1,5 +1,3 @@
-# Seq
-
 ## Description
 
 ## Usage

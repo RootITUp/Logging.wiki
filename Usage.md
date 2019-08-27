@@ -1,5 +1,3 @@
-# Usage
-
 ## Description
 
 ## Configuration

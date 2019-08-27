@@ -1,42 +1,39 @@
 # Powershell Logging Module
 
-## Features
+## Concepts
 
-* Separate thread that dispatch messages to targets to avoid bottleneck in the main script
-* Extensible with new targets
-* Custom formatting
-* Each target can have his own logging level
+* [[Features|Features]]
+* [[Installation|Installation]]
+* [[Usage|Usage]]
 
-## Installation
+## Targets
 
-### PowerShell Gallery
+* [[About Targets|Targets]]
+* [[Console|Console]]
+* [[Email|Email]]
+* [[File|File]]
+* [[ElasticSearch|ElasticSearch]]
+* [[Seq|Seq]]
+* [[Slack|Slack]]
+* [[Teams|Teams]]
+* [[WinEventLog|WinEventLog]]
 
-```powershell
-> Install-Module Logging
-> Import-Module Logging
-```
+## Commands
 
-### GitHub
-
-#### Clone Repo
-
-```terminal
-> git clone https://github.com/EsOsO/Logging.git
-> Import-Module .\Logging\Logging.psm1
-
-```
-
-#### Download Repo
-
-* Download [the zip](https://github.com/EsOsO/Logging/releases/latest)
-* Ublock the zip file (`Unblock-File -Path <path_to_zip>`)
-* Unzip the content of "Logging-master" to:
-  * C:\Program Files\WindowsPowerShell\Modules\Logging **[System wide]**
-  * D:\Users\\{username}\Documents\WindowsPowerShell\Modules\Logging **[User only]**
-
-```powershell
-> Import-Module Logging
-```
+* [[Add‐LoggingLevel|Add‐LoggingLevel]]
+* [[Add‐LoggingTarget|Add‐LoggingTarget]]
+* [[Get‐LoggingAvailableTarget|Get‐LoggingAvailableTarget]]
+* [[Get‐LoggingCallerScope|Get‐LoggingCallerScope]]
+* [[Get‐LoggingDefaultFormat|Get‐LoggingDefaultFormat]]
+* [[Get‐LoggingDefaultLevel|Get‐LoggingDefaultLevel]]
+* [[Get‐LoggingTarget|Get‐LoggingTarget]]
+* [[Get‐LoggingTargetAvailable|Get‐LoggingTargetAvailable]]
+* [[Set‐LoggingCallerScope|Set‐LoggingCallerScope]]
+* [[Set‐LoggingCustomTarget|Set‐LoggingCustomTarget]]
+* [[Set‐LoggingDefaultFormat|Set‐LoggingDefaultFormat]]
+* [[Set‐LoggingDefaultLevel|Set‐LoggingDefaultLevel]]
+* [[Wait‐Logging|Wait‐Logging]]
+* [[Write‐Log|Write‐Log]]
 
 ## TL;DR
 
@@ -51,7 +48,7 @@ foreach ($i in 1..100) {
     Start-Sleep -Milliseconds (Get-Random -Min 100 -Max 1000)
 }
 
-Wait-Logging        # See Note
+Wait-Logging # See Note
 ```
 
 ### NOTE
