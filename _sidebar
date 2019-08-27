@@ -1,0 +1,21 @@
+## Concepts
+
+* [[Installation|Home]]
+* [[Usage|Usage]]
+
+## Targets
+
+* [[About Targets|targets/Targets]]
+* [[Console|targets/Console]]
+* [[Email|targets/Email]]
+* [[File|targets/File]]
+* [[ElasticSearch|targets/ElasticSearch]]
+* [[Seq|targets/Seq]]
+* [[Slack|targets/Slack]]
+* [[Teams|targets/Teams]]
+* [[WinEventLog|targets/WinEventLog]]
+
+## Commands
+
+* [[Write‐Log|functions/Write‐Log]]
+* [[Wait‐Logging|functions/Wait‐Logging]]
