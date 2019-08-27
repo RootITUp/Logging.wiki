@@ -5,17 +5,17 @@
 
 ## Targets
 
-* [[About Targets|targets/Targets]]
-* [[Console|targets/Console]]
-* [[Email|targets/Email]]
-* [[File|targets/File]]
-* [[ElasticSearch|targets/ElasticSearch]]
-* [[Seq|targets/Seq]]
-* [[Slack|targets/Slack]]
-* [[Teams|targets/Teams]]
-* [[WinEventLog|targets/WinEventLog]]
+* [[About Targets|Targets]]
+* [[Console|Console]]
+* [[Email|Email]]
+* [[File|File]]
+* [[ElasticSearch|ElasticSearch]]
+* [[Seq|Seq]]
+* [[Slack|Slack]]
+* [[Teams|Teams]]
+* [[WinEventLog|WinEventLog]]
 
 ## Commands
 
-* [[Write‐Log|functions/Write‐Log]]
-* [[Wait‐Logging|functions/Wait‐Logging]]
+* [[Write‐Log|Write‐Log]]
+* [[Wait‐Logging|Wait‐Logging]]
