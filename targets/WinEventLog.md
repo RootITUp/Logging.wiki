@@ -14,9 +14,9 @@ You can now log to the EventLog from your script
 > Add-LoggingTarget -Name WinEventLog -Configuration @{
     LogName = <NOTSET>          # <Required> Name of the log to which the events are written (eg. 'Application', 'System' and etc.)
     Source  = <NOTSET>          # <Required> Event source, which is typically the name of the application that is writing the event to the log
+}
 
 Write-Log -Level 'WARNING' -Message 'Hello, Powershell!'
 Write-Log -Level 'WARNING' -Message 'Hello, {0}!' -Arguments 'Powershell'
 Write-Log -Level 'WARNING' -Message 'Hello, {0}!' -Arguments 'Powershell' -Body @{ EventID = 123 }
-}
 ```
